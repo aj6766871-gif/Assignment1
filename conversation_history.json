@@ -1,0 +1,8 @@
+[
+  {
+    "question": "library books",
+    "answer": "[SIMULATED RESPONSE]\n[library_info.txt] Library Information\n[library_info.txt] The library is open from 8:30 AM to 6:00 PM, Monday to Saturday.",
+    "source": "library_info.txt",
+    "tokens_used": 27
+  }
+]
